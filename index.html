@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<title>La Pajarera Café, Tongoy</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="La Pajarera Café, cafetería y tienda de productos naturales en Fundición Sur 76, Tongoy. Café de grano, rollos de canela, tortas y empanadas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Karla:wght@400;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0468b3;--hondo:#054a8f;--luz:#0098de;--letrero:#111a26;--sol:#e6d62a;--mar:#4bd6ce;--madera:#a5673a;--vereda:#d9d5cb;--pata:#c8434f;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--letrero);font:18px/1.55 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Allerta Stencil",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,46px)}
+p{margin:0;max-width:56ch}a{color:inherit;text-underline-offset:4px}
+svg{display:block}
+.in{max-width:1180px;margin:auto}
+.band{padding:clamp(52px,7vw,96px) max(5vw,20px)}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px;box-shadow:0 0 0 3px var(--letrero)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:10px 22px;border-radius:4px;background:var(--sol);color:var(--letrero);font-weight:700;text-decoration:none}
+.btn:hover{background:#fff}
+.btn.o{background:var(--letrero);color:#fff}.btn.o:hover{background:#000}
+
+/* fachada de listones azules */
+.fachada{color:#fff;background:repeating-linear-gradient(#0468b3 0 34px,#0560a6 34px 37px,#054a8f 37px 41px)}
+.letrero{background:var(--letrero);border-bottom:6px solid #000;padding:0 max(5vw,20px)}
+.letrero .in{display:flex;align-items:center;justify-content:space-between;gap:6px 28px;flex-wrap:wrap;padding:12px 0}
+.letrero b{font:400 21px "Allerta Stencil",Impact,sans-serif}
+.letrero nav{display:flex;gap:24px}
+.letrero nav a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}
+.letrero nav a:hover{text-decoration:underline}
+.frente{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,64px);width:min(1180px,100% - max(10vw,40px));align-items:end}
+.texto{align-self:center;padding:clamp(36px,5vw,72px) 0}
+h1{font-size:clamp(50px,8vw,112px);line-height:.94}
+.texto p{font-size:clamp(19px,1.8vw,23px);margin-top:22px;max-width:30ch}
+.puerta svg{width:100%;height:auto;max-height:600px}
+
+/* pizarras en la vereda */
+.vereda{background:linear-gradient(#b9b4a7 0 8px,var(--vereda) 8px);padding-top:clamp(44px,5vw,72px)}
+.pizarras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:34px;align-items:end}
+.piz{background:#1d2a2c;color:#fff;border:12px solid var(--c);border-radius:5px;padding:22px 20px 26px;position:relative;margin-bottom:26px}
+.piz:before,.piz:after{content:"";position:absolute;bottom:-38px;width:12px;height:28px;background:var(--c)}
+.piz:before{left:4px}.piz:after{right:4px}
+.piz h3{font-size:27px;color:var(--t)}
+.piz ul{list-style:none;margin:14px 0 0;padding:0;font:22px/1.25 "Patrick Hand",Karla,sans-serif}
+.piz li{padding:6px 0}
+.piz small{display:block;font:16px/1.4 Karla,sans-serif;color:#cfdadb}
+
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 72px;align-items:start}
+.dos p{margin-top:16px}
+dl{margin:0}dl div{padding:16px 0;border-bottom:2px solid #d5e3ee}dl div:first-child{padding-top:4px}
+dt{font-weight:700;color:var(--hondo)}dd{margin:2px 0 0;font-size:20px}
+
+.playa{background:#060914;color:#fff;overflow:hidden}
+.playa svg{width:100%;height:clamp(240px,34vw,440px)}
+.playa .pie{padding:0 max(5vw,20px) 40px;background:var(--hondo)}
+.playa .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+.surf{animation:ola 5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 90%}
+@keyframes ola{from{transform:translateY(-5px) rotate(-3deg)}to{transform:translateY(7px) rotate(3deg)}}
+@media(max-width:1000px){.pizarras{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.frente,.dos{grid-template-columns:minmax(0,1fr)}.texto{padding-bottom:0}.puerta svg{max-height:400px}}
+@media(max-width:520px){.pizarras{grid-template-columns:minmax(0,1fr)}.letrero nav{gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.surf{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="ave"><g fill="none" stroke="#c8434f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M88 146L82 196L90 248L106 250M104 146L114 196L108 248L124 250"/></g>
+<path fill="#fff" d="M30 124C56 162 116 168 134 130C144 106 138 86 146 62C148 44 134 36 124 44C112 54 116 74 106 92C92 104 56 104 30 124Z"/>
+<path fill="#111a26" d="M10 128C44 96 84 98 104 88C116 76 110 54 120 40C130 28 148 34 151 47C140 47 130 54 128 68C126 92 124 110 108 122C86 138 46 136 10 128Z"/>
+<path fill="#111a26" d="M148 45L204 60L147 53Z"/><circle cx="139" cy="44" r="3.2" fill="#fff"/></g>
+</defs></svg>
+
+<header class="fachada">
+<div class="letrero"><div class="in"><b>La Pajarera Café</b><nav aria-label="Principal"><a href="#carta">Carta</a><a href="#tienda">Tienda</a><a href="#visita">Cómo llegar</a></nav></div></div>
+<div class="in frente">
+<div class="texto"><h1>La Pajarera Café</h1><p>Café de grano, rollos de canela, tortas y empanadas en la casa azul de Fundición Sur, en Tongoy.</p>
+<div class="btns"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa%20La%20Pajarera%20Cafe%2C%20Fundici%C3%B3n%20Sur%2076%2C%20Tongoy" target="_blank" rel="noopener">Cómo llegar</a><a class="btn o" href="tel:+56978549679">Llamar al café</a></div></div>
+<div class="puerta"><svg viewBox="0 0 590 560" role="img" aria-label="Ilustración de la fachada azul del café: letrero, puertas de madera con vidrios y un perrito, el ave del logo, en la entrada">
+<rect x="30" y="40" width="460" height="92" fill="#111a26"/><text x="260" y="110" text-anchor="middle" font-family="Allerta Stencil,Impact,sans-serif" font-size="74" letter-spacing="14" fill="#fff">CAFÉ</text>
+<rect x="150" y="164" width="240" height="396" fill="#6e3f20"/>
+<g id="h"><rect x="160" y="174" width="106" height="386" fill="#a5673a"/><rect x="172" y="188" width="82" height="232" fill="#ffe9a8"/><path d="M213 188V420M172 246H254M172 304H254M172 362H254" stroke="#a5673a" stroke-width="7"/><rect x="172" y="440" width="82" height="100" fill="#8a5229"/></g>
+<use href="#h" x="114"/><circle cx="258" cy="432" r="5" fill="#e6d62a"/><circle cx="282" cy="432" r="5" fill="#e6d62a"/>
+<path d="M70 132V176M110 132V176" stroke="#111a26" stroke-width="4"/>
+<circle cx="76" cy="244" r="70" fill="#fff" stroke="#111a26" stroke-width="5"/><circle cx="76" cy="244" r="60" fill="none" stroke="#111a26" stroke-width="2"/>
+<use href="#ave" transform="translate(32 192) scale(.41)"/>
+<g transform="translate(424 190)"><rect width="76" height="98" fill="#1d2a2c" stroke="#e6d62a" stroke-width="8"/><path d="M22 46h28v14a14 14 0 0 1-28 0zM50 50q12 0 8 10q-3 5-9 5M30 36q-5-6 0-12M42 36q-5-6 0-12" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></g>
+<use href="#ave" transform="translate(398 334) scale(.9)"/>
+</svg></div>
+</div>
+</header>
+
+<main>
+<section class="vereda band" id="carta"><div class="in"><h2>Lo que hay en las pizarras</h2>
+<div class="pizarras">
+<div class="piz" style="--c:#e6d62a;--t:#f4e85c"><h3>Café</h3><ul><li>Expreso y ristretto</li><li>Americano</li><li>Latte</li><li>Capuchino</li><li>Capuchino irish</li><li>Mocaccino</li><li>Café helado</li><li>Chocolate caliente</li><li>Té e infusiones</li></ul></div>
+<div class="piz" style="--c:#e07a8b;--t:#ffb3bf"><h3>Dulce</h3><ul><li>Rollos de canela</li><li>Medialunas grandes</li><li>Masas rellenas</li><li>Pasteles</li><li>Tortas</li></ul></div>
+<div class="piz" style="--c:#e0782f;--t:#ffb37d"><h3>Salado</h3><ul><li>Empanadas de pino<small>Con carne picada</small></li><li>Sándwich de queso prensado</li></ul></div>
+<div class="piz" style="--c:#2ebfb0;--t:#7fe9df"><h3>Jugos y helados</h3><ul><li>Jugos mix<small>De frutas y verduras: piña, mango, manzana verde, melón tuna, kiwi, espinaca, pepino</small></li><li>Batidos</li><li>Milkshakes</li><li>Helados</li></ul></div>
+</div></div></section>
+
+<section class="band" id="galeria" hidden><div class="in fotos" id="fotos"></div></section>
+
+<section class="band" id="tienda"><div class="in dos">
+<div><h2>También es tienda de productos naturales</h2><p>Mientras sale el café puedes mirar la tienda. Entre otras cosas hay stevia en polvo, en gotas y en sachet.</p>
+<div class="btns"><a class="btn o" href="https://www.instagram.com/lapajareracafe/" target="_blank" rel="noopener">Ver novedades en Instagram</a></div></div>
+<dl id="visita">
+<div><dt>Dirección</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa%20La%20Pajarera%20Cafe%2C%20Fundici%C3%B3n%20Sur%2076%2C%20Tongoy" target="_blank" rel="noopener">Fundición Sur 76, Tongoy</a></dd></div>
+<div><dt>Teléfono</dt><dd><a href="tel:+56978549679">+56 9 7854 9679</a></dd></div>
+<div><dt>Instagram</dt><dd><a href="https://www.instagram.com/lapajareracafe/" target="_blank" rel="noopener">@lapajareracafe</a></dd></div>
+<div id="hor" hidden><dt>Horario</dt><dd id="horas"></dd></div>
+</dl></div></section>
+</main>
+
+<footer class="playa">
+<svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustración: el ave del logo surfea una ola sobre una tabla amarilla">
+<circle cx="600" cy="230" r="186" fill="#4bd6ce"/>
+<path fill="#3da0bc" d="M0 300Q150 250 300 296T600 290T900 296T1200 280V420H0Z"/>
+<g class="surf"><path fill="#e6d62a" stroke="#111a26" stroke-width="4" d="M440 322Q600 362 776 290Q740 354 600 360Q490 362 440 322Z"/><use href="#ave" transform="translate(500 88)"/></g>
+<path fill="#0468b3" d="M0 350Q150 318 300 348T600 352T900 346T1200 340V420H0Z"/>
+<path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M120 346q60-16 120 0M850 350q60-16 110-2"/>
+<path fill="#054a8f" d="M0 392Q150 370 300 388T600 390T900 388T1200 384V421H0Z"/></svg>
+<div class="pie"><div class="in"><b>La Pajarera Café</b><span>Fundición Sur 76, Tongoy, Chile</span></div></div>
+</footer>
+<script>{
+// HORARIO: escribe el texto, por ejemplo "Lunes a sábado, 9:00 a 20:00". Vacío = no se muestra.
+const HORARIO="";
+// FOTOS: una línea por foto, ["archivo o enlace","qué se ve"]. Sin fotos, la sección no se muestra.
+const FOTOS=[];
+const $=i=>document.getElementById(i);
+if(HORARIO){$("horas").textContent=HORARIO;$("hor").hidden=false}
+if(FOTOS.length){for(const [s,a] of FOTOS){const i=new Image();i.src=s;i.alt=a;$("fotos").append(i)}$("galeria").hidden=false}
+}</script>
+</body></html>
